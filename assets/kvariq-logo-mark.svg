@@ -1,0 +1,6 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kvariq logo mark">
+  <rect width="56" height="56" rx="14" fill="#0A0F10"/>
+  <path d="M18 15V41" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M39 16 22 28l18 12" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 28h8" stroke="#00B7D7" stroke-width="4" stroke-linecap="round"/>
+</svg>
